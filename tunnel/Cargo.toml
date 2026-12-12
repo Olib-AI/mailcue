@@ -50,7 +50,7 @@ hickory-resolver = { version = "0.26", default-features = false, features = ["to
 httpdate = "1.0"
 
 # Sidecar specifics
-notify = { version = "8.2", default-features = false, features = ["macos_kqueue"] }
+notify = { version = "9.0", default-features = false, features = ["macos_kqueue"] }
 ipnet = { version = "2.12", features = ["serde"] }
 hyper = { version = "1.9", features = ["http1", "server"] }
 hyper-util = { version = "0.1", features = ["tokio"] }
