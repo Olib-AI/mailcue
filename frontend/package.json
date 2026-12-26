@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@hookform/resolvers": "^7.0.12",
+    "@hookform/resolvers": "^7.0.26",
     "@microsoft/fetch-event-source": "^2.0.1",
     "@tanstack/react-query": "^5.108.7",
     "@tiptap/core": "3.35.2",
